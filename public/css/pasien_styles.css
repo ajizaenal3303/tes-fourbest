@@ -1,0 +1,32 @@
+/* Style untuk info item */
+.info-item {
+    padding: 0.8rem;
+    background-color: #f8fafc;
+    border-radius: 0.5rem;
+    border-left: 3px solid #4e73df;
+}
+
+.info-item h6 {
+    margin-bottom: 0.3rem;
+}
+
+.info-item p {
+    margin-bottom: 0;
+    color: #495057;
+}
+
+/* Style untuk foto profil */
+.img-thumbnail {
+    padding: 0.25rem;
+    border: 2px solid #e3ebf7;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .col-md-4.border-right {
+        border-right: none !important;
+        border-bottom: 1px solid #dee2e6;
+        padding-bottom: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+}

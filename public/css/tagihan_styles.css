@@ -1,0 +1,21 @@
+#searchResults {
+    max-height: 400px;
+    overflow-y: auto;
+}
+.patient-row:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+#createInvoiceModal .modal-header {
+    border-radius: 0;
+}
+#resetSearch {
+    border-color: #d1d3e2;
+}
+#resetSearch:hover {
+    background-color: #f8f9fc;
+}
+#createInvoiceModal .modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+}
